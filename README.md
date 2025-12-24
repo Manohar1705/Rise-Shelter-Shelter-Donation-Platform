@@ -1,1 +1,1 @@
-# Rise-Shelter-Shelter-Donation-Platform
+# ShelterRise: A Smart Platform for Disaster Relief and Shelter Support
